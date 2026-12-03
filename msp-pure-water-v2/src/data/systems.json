@@ -9,7 +9,7 @@
   {
    "id": "city",
    "label": "City Water Systems",
-   "intro": "Municipal water in the Twin Cities is treated and safe, but it typically carries hardness minerals plus chlorine or chloramine disinfectant. These systems soften and filter every tap in the house."
+   "intro": "Municipal water in the Twin Cities is treated and safe, but it typically carries hardness minerals plus chlorine or chloramine disinfectant. These systems soften, filter or condition the water at every tap in the house."
   },
   {
    "id": "well",
@@ -642,6 +642,284 @@
    "seo_short": "Dual Tank Water Softener & Filter"
   },
   {
+   "id": "salt-free-conditioner",
+   "category": "city",
+   "name": "Whole Home Salt-Free Conditioner",
+   "short": "Salt-Free Conditioner",
+   "badge": null,
+   "price": 2999,
+   "image": "system-salt-free-conditioner.v1.webp",
+   "image_alt": "Whole Home Salt-Free Conditioner: a single salt-free conditioning tank",
+   "for": "Homeowners who want scale protection for pipes, water heaters and appliances with no salt bags, no brine discharge, no drain line and no electricity.",
+   "problems": [
+    "Scale Buildup",
+    "No Salt or Brine Tank",
+    "Keeps Natural Minerals"
+   ],
+   "stages": [
+    {
+     "n": "01",
+     "title": "Salt-free conditioning tank",
+     "text": "One 10\" × 54\" tank holds 10 liters of salt-free conditioning media and treats all the water entering your home."
+    },
+    {
+     "n": "02",
+     "title": "Scale conditioning",
+     "text": "The media conditions hardness minerals so they are far less able to stick to pipes, water heaters and fixtures as scale. It does not remove hardness the way 10% crosslinked resin does."
+    },
+    {
+     "n": "03",
+     "title": "In/out head",
+     "text": "Zero electricity, zero drain line, zero salt. Nothing to program."
+    },
+    {
+     "n": "04",
+     "title": "Reverse osmosis at the kitchen sink",
+     "text": "A tank reverse osmosis drinking-water system is included for the water you drink and cook with."
+    }
+   ],
+   "specs": [
+    [
+     "Valve flow rate",
+     "25.5 GPM"
+    ],
+    [
+     "Softening capacity",
+     "Not applicable (salt-free conditioning)"
+    ],
+    [
+     "Conditioning media",
+     "10 liters, salt-free"
+    ],
+    [
+     "Conditioning tank",
+     "10\" × 54\""
+    ],
+    [
+     "Configuration",
+     "Single tank"
+    ],
+    [
+     "Salt required",
+     "None"
+    ],
+    [
+     "Drain line",
+     "Not needed"
+    ],
+    [
+     "Electricity",
+     "None"
+    ],
+    [
+     "Carbon filtration",
+     "Not included"
+    ],
+    [
+     "Control head",
+     "In/out head"
+    ]
+   ],
+   "included": [
+    "Reverse osmosis drinking-water system (tank RO included; tankless upgrade +$200; 1-year RO warranty)",
+    "Professional installation",
+    "System walkthrough at install",
+    "Lifetime warranty on tank and valve, 10-year media warranty, 1-year labor warranty"
+   ],
+   "warranty": "Lifetime warranty on tank and valve, 10-year media warranty, 1-year labor warranty",
+   "options": [
+    {
+     "key": "ro",
+     "label": "Reverse osmosis drinking system",
+     "type": "single",
+     "choices": [
+      {
+       "label": "Tank RO",
+       "add": 0,
+       "inc": true,
+       "list_add": 0
+      },
+      {
+       "label": "Tankless RO (HW800 AlkaPro)",
+       "add": 200,
+       "inc": false,
+       "list_add": 300
+      }
+     ]
+    },
+    {
+     "key": "basement",
+     "label": "Fixture installation",
+     "type": "single",
+     "note": "The kitchen faucet under the sink is included. Each extra run is an additional fixture: $500 for one, $750 for two. Additional fixtures are for the tank RO only, because its pressurized tank pushes the water there. The tankless RO installs under the kitchen sink.",
+     "choices": [
+      {
+       "label": "Kitchen faucet, under the sink",
+       "title": "Kitchen Faucet",
+       "sub": "Standard installation under the kitchen sink",
+       "icon": "faucet",
+       "add": 0,
+       "inc": true,
+       "list_add": 0,
+       "silent": true
+      },
+      {
+       "label": "One additional fixture",
+       "title": "One Additional Fixture",
+       "sub": "A fridge line from under the sink, or a basement install feeding the kitchen faucet",
+       "icon": "fridge",
+       "add": 500,
+       "list_add": 500
+      },
+      {
+       "label": "Two additional fixtures",
+       "title": "Two Additional Fixtures",
+       "sub": "A basement install feeding both the kitchen faucet and the fridge",
+       "icon": "both",
+       "add": 750,
+       "list_add": 750
+      }
+     ],
+     "requires": {
+      "ro": 0
+     }
+    }
+   ],
+   "components": [
+    "saltfree-media",
+    "inout-head"
+   ],
+   "what_it_does": "Whole-home salt-free scale conditioning in a single tank. No salt bags, no brine discharge, no regeneration cycles and no electricity. It keeps healthy minerals in your water while helping stop them from sticking to pipes and appliances. It conditions the water. It does not soften it or filter chlorine.",
+   "leads": [
+    "No salt, no brine discharge, no drain line, no electricity",
+    "Keeps beneficial calcium and magnesium in your water",
+    "Helps protect water heaters, dishwashers and plumbing from scale",
+    "Free reverse osmosis drinking-water system included"
+   ],
+   "nsf": true,
+   "aspects": [
+    {
+     "kicker": "Salt-Free Conditioning Tank",
+     "crossed": "Salt bags & brine",
+     "headline": "Scale, without the salt.",
+     "body": "One tank of salt-free conditioning media treats all the water entering your home. It conditions hardness minerals so they are far less able to bond to pipes, water heaters and fixtures as scale, while the healthy calcium and magnesium stay in the water. No salt, no brine discharge, no regeneration.",
+     "stats": [
+      [
+       "Media",
+       "10 liters"
+      ],
+      [
+       "Tank",
+       "10\" × 54\""
+      ]
+     ]
+    },
+    {
+     "kicker": "In/Out Head",
+     "crossed": "Programming & electricity",
+     "headline": "Nothing to set. Nothing to plug in.",
+     "body": "A simple in/out head sits on top of the tank. There is no regeneration cycle, so there is no timer to program, no power outlet to find and no drain line to run.",
+     "stats": [
+      [
+       "Electricity",
+       "None"
+      ],
+      [
+       "Drain line",
+       "Not needed"
+      ]
+     ]
+    },
+    {
+     "kicker": "What It Is Not",
+     "crossed": "Surprises",
+     "headline": "A conditioner. Not a softener, not a filter.",
+     "body": "We tell you this plainly before you buy. This system does not remove hardness, so you will not get the slick soft-water feel, and it does not filter chlorine or chloramine. If you want filtration too, the Complete Salt-Free Filtration System adds a Jacobi catalytic carbon tank. If you want truly soft water, choose a system with 10% crosslinked resin.",
+     "stats": [
+      [
+       "Softening",
+       "Not applicable"
+      ],
+      [
+       "Chlorine filtration",
+       "Not included"
+      ]
+     ]
+    },
+    {
+     "kicker": "Reverse Osmosis Included",
+     "crossed": "Bottled water",
+     "headline": "Purified water at the kitchen sink.",
+     "body": "A tank reverse osmosis drinking-water system is installed with the conditioner and feeds its own faucet at the kitchen sink. Upgrade to the tankless HW800 AlkaPro for $200.",
+     "stats": [
+      [
+       "Tank RO",
+       "Included"
+      ],
+      [
+       "Tankless upgrade",
+       "+$200"
+      ]
+     ]
+    },
+    {
+     "kicker": "The Numbers",
+     "crossed": "Guesswork",
+     "headline": "The simplest system to own.",
+     "body": "Zero electricity, zero drain line, zero salt. 25.5 GPM valve flow, a lifetime tank and valve warranty, a 10-year media warranty, a 1-year labor warranty, and a free reverse osmosis drinking-water system included.",
+     "stats": [
+      [
+       "Valve flow",
+       "25.5 GPM"
+      ],
+      [
+       "Conditioning tank",
+       "10\" × 54\""
+      ],
+      [
+       "Softening",
+       "Not applicable"
+      ],
+      [
+       "Warranty",
+       "Lifetime tank & valve / 10-yr media"
+      ]
+     ]
+    }
+   ],
+   "callouts": [
+    {
+     "label": "In/out head",
+     "x": 50,
+     "y": 14
+    },
+    {
+     "label": "Conditioning tank",
+     "x": 50,
+     "y": 46
+    }
+   ],
+   "description_lines": [
+    [
+     "Salt-Free Conditioning Tank (10\" × 54\", 10 liters of media)",
+     "Conditions hardness minerals so they are far less able to form scale. Does not soften."
+    ],
+    [
+     "In/Out Head",
+     "No regeneration, no electricity, no drain, no salt."
+    ],
+    [
+     "Not Included",
+     "Carbon filtration for chlorine and chloramine. The Complete Salt-Free Filtration System adds it."
+    ],
+    [
+     "Free Reverse Osmosis",
+     "Tank reverse osmosis drinking-water system included with installation. Tankless HW800 AlkaPro upgrade, $200."
+    ]
+   ],
+   "list_price": 4999
+  },
+  {
    "id": "salt-free",
    "category": "city",
    "name": "Whole Home Complete Salt-Free Filtration System",
@@ -693,7 +971,7 @@
     ],
     [
      "Conditioning tank",
-     "10\" × 58\""
+     "10\" × 54\""
     ],
     [
      "Carbon",
@@ -873,7 +1151,7 @@
       ],
       [
        "Conditioning tank",
-       "10\" × 58\""
+       "10\" × 54\""
       ],
       [
        "Softening",
@@ -909,7 +1187,7 @@
      "Removes chlorine, chloramine, chemicals and odors from all your water."
     ],
     [
-     "Salt-Free Conditioning Tank (10\" × 58\", 10 liters of media)",
+     "Salt-Free Conditioning Tank (10\" × 54\", 10 liters of media)",
      "Transforms hardness minerals so they cannot form scale. Does not soften."
     ],
     [

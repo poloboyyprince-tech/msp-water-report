@@ -515,16 +515,16 @@ def ro_page():
         ("Drinking-water questions we hear most", [("Taste", "Residual chlorine, hardness and dissolved solids all affect taste. RO plus remineralization is the fix most homeowners notice first."), ("Bottled water", "A dedicated faucet replaces the cases, the clutter and the recycling."), ("Well water", "On a well, RO adds a second barrier for drinking water after whole-home treatment handles iron and hardness.")]), extra)
 
 def compare_page():
-    cols = [SYSTEMS[i] for i in ["whole-home-softener", "dual-tank-city", "salt-free", "dual-tank-well", "iron-sulfur"]]
+    cols = [SYSTEMS[i] for i in ["whole-home-softener", "dual-tank-city", "salt-free-conditioner", "salt-free", "dual-tank-well", "iron-sulfur"]]
     def row(label, fn): return "<tr><th>%s</th>%s</tr>" % (label, "".join("<td>%s</td>" % fn(s) for s in cols))
     yes = '<span class="yes">%s Yes</span>' % ICON["check"]; no = '<span class="no">—</span>'
     tbl = ('<table class="compare"><thead><tr><th>Compare</th>%s</tr></thead><tbody>' % "".join('<th><img src="/assets/img/%s" width="56" height="56" loading="lazy" alt="%s" class="cthumb"><br>%s</th>' % (s["image"].replace(".webp", "-640.webp") if has_img(s["image"].replace(".webp", "-640.webp")) else s["image"], e(s["image_alt"]), e(s["short"])) for s in cols) +
         row("Water source", lambda s: "City water" if s["category"] == "city" else "Well water") +
         row("Installed price", lambda s: '<span class="cprice"><s class="was">%s</s> %s</span>' % (money(s["list_price"]), money(s["price"]))) +
-        row("Softens (ion exchange)", lambda s: yes if s["id"] != "salt-free" else '<span class="no">Salt-free conditioning only</span>') +
-        row("Chlorine / chloramine", lambda s: yes if s["category"] == "city" else '<span class="no">Not typical on wells</span>') +
+        row("Softens (ion exchange)", lambda s: yes if s["id"] not in ("salt-free", "salt-free-conditioner") else '<span class="no">Salt-free conditioning only</span>') +
+        row("Chlorine / chloramine", lambda s: '<span class="no">Not included</span>' if s["id"] == "salt-free-conditioner" else yes if s["category"] == "city" else '<span class="no">Not typical on wells</span>') +
         row("Iron, sulfur, manganese", lambda s: yes if s["category"] == "well" else no) +
-        row("Treatment", lambda s: "Air oxidation (chemical-free)" if s["id"] == "dual-tank-well" else "Peroxide injection + carbon" if s["id"] == "iron-sulfur" else "Carbon + salt-free conditioner" if s["id"] == "salt-free" else "Carbon + softening, two tanks" if s["id"] == "dual-tank-city" else "Carbon + softening, one tank") +
+        row("Treatment", lambda s: "Air oxidation (chemical-free)" if s["id"] == "dual-tank-well" else "Peroxide injection + carbon" if s["id"] == "iron-sulfur" else "Salt-free conditioner only" if s["id"] == "salt-free-conditioner" else "Carbon + salt-free conditioner" if s["id"] == "salt-free" else "Carbon + softening, two tanks" if s["id"] == "dual-tank-city" else "Carbon + softening, one tank") +
         row("Softening capacity", lambda s: dict(s["specs"]).get("Softening capacity", "Sized at consultation")) +
         row("Valve flow", lambda s: dict(s["specs"]).get("Valve flow rate", "Sized at consultation")) +
         row("RO drinking system", lambda s: '<span class="yes">Included free</span>') +

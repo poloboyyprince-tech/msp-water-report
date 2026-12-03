@@ -221,5 +221,26 @@
     "Polyethylene"
    ]
   ]
+ },
+ "inout-head": {
+  "kicker": "Control head",
+  "name": "In/Out Head",
+  "what": "A simple in/out head on top of the conditioning tank. There's no regeneration cycle to run, so there is no control valve, no timer and no power cord.",
+  "does": "Directs incoming water through the conditioning media and sends the treated water on to the rest of the house.",
+  "value": "Fewer moving parts than a regenerating valve, nothing to program and nothing to plug in.",
+  "stats": [
+   [
+    "Regeneration",
+    "None required"
+   ],
+   [
+    "Electricity",
+    "None"
+   ],
+   [
+    "Drain line",
+    "Not needed"
+   ]
+  ]
  }
 }

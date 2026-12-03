@@ -1321,18 +1321,18 @@
      "key": "sediment",
      "label": "Pre-system sediment filter",
      "type": "toggle",
-     "add": 399,
+     "add": 400,
      "rec": true,
      "note": "Recommended for most wells",
-     "list_add": 699
+     "list_add": 700
     },
     {
      "key": "uv",
      "label": "Whole-home UV purifier",
      "type": "toggle",
-     "add": 899,
+     "add": 900,
      "note": "Disinfection barrier after filtration",
-     "list_add": 1499
+     "list_add": 1500
     },
     {
      "key": "basement",
@@ -1658,18 +1658,18 @@
      "key": "sediment",
      "label": "Pre-system sediment filter",
      "type": "toggle",
-     "add": 399,
+     "add": 400,
      "rec": true,
      "note": "Recommended for most wells",
-     "list_add": 699
+     "list_add": 700
     },
     {
      "key": "uv",
      "label": "Whole-home UV purifier",
      "type": "toggle",
-     "add": 899,
+     "add": 900,
      "note": "Disinfection barrier after filtration",
-     "list_add": 1499
+     "list_add": 1500
     },
     {
      "key": "basement",
@@ -2307,7 +2307,7 @@
    "name": "Pre-System Sediment Filter",
    "short": "Pre-Sediment Filter",
    "badge": "Recommended for wells",
-   "price": 399,
+   "price": 400,
    "price_prefix": "+",
    "image": "addon-sediment.v5.webp",
    "image_alt": "Pre-system sediment filter with blue housing and black cap",
@@ -2356,7 +2356,7 @@
      "Rated up to 5 GPM with low pressure drop; ~10,000 gallon filter life. Mounting bracket and wrench included."
     ]
    ],
-   "list_price": 699,
+   "list_price": 700,
    "leads": []
   },
   {
@@ -2365,7 +2365,7 @@
    "name": "Whole-Home UV Purifier",
    "short": "UV Purifier",
    "badge": "Disinfection barrier",
-   "price": 899,
+   "price": 900,
    "price_prefix": "+",
    "image": "addon-uv.v5.webp",
    "image_alt": "Whole-house ultraviolet purifier: stainless steel chamber with UV lamps, quartz sleeves, ballast and mounting clamps",
@@ -2406,7 +2406,7 @@
      "Installed after filtration. Does not remove iron, sediment or dissolved chemicals."
     ]
    ],
-   "list_price": 1499,
+   "list_price": 1500,
    "leads": []
   }
  ]

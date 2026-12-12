@@ -485,7 +485,6 @@ code{background:var(--bg3); border:1px solid var(--border); border-radius:5px; p
         <button class="nav-link" data-view="qualify"><span class="nav-ico">✅</span> Qualifying the Customer</button>
         <button class="nav-link" data-view="objections"><span class="nav-ico">🛡️</span> Objection Handler</button>
         <button class="nav-link" data-view="faq"><span class="nav-ico">💬</span> FAQ Bank</button>
-        <button class="nav-link" data-view="prescribe"><span class="nav-ico">🩺</span> Diagnose &amp; Prescribe</button>
         <button class="nav-link" data-view="followup"><span class="nav-ico">⚡</span> Speed &amp; Follow-Up</button>
         <button class="nav-link" data-view="tonality"><span class="nav-ico">🔊</span> Tonality &amp; Pacing</button>
       </div>
@@ -570,7 +569,6 @@ code{background:var(--bg3); border:1px solid var(--border); border-radius:5px; p
       <div class="jump-grid">
         <button class="jump" data-view="phoneclose"><div class="j-ico">📞</div><div class="j-t">The Sales Call</div><div class="j-d">The full rapport-first, question-based call — open, discover, prescribe, close.</div></button>
         <button class="jump" data-view="lineup"><div class="j-ico">🧱</div><div class="j-t">Know the Product</div><div class="j-d">Every system and the honest story behind it — your back-pocket knowledge.</div></button>
-        <button class="jump" data-view="prescribe"><div class="j-ico">🩺</div><div class="j-t">Diagnose &amp; Prescribe</div><div class="j-d">Match the complaint to the right solution, every time.</div></button>
         <button class="jump" data-view="objections"><div class="j-ico">🛡️</div><div class="j-t">Objection Handler</div><div class="j-d">What they really mean, and how to respond like an advisor.</div></button>
         <button class="jump" data-view="pk"><div class="j-ico">🧠</div><div class="j-t">Know Your Product</div><div class="j-d">Flip-card trainer for every core talking point.</div></button>
         <button class="jump" data-view="quiz"><div class="j-ico">✅</div><div class="j-t">Knowledge Test</div><div class="j-d">Drill the product knowledge until it's automatic.</div></button>
@@ -609,7 +607,6 @@ code{background:var(--bg3); border:1px solid var(--border); border-radius:5px; p
         <button class="jump" data-view="faq"><div class="j-ico">💬</div><div class="j-t">FAQ Bank</div><div class="j-d">Your live command-F bank — search it mid-call for any technical answer.</div></button>
         <button class="jump" data-view="objections"><div class="j-ico">🛡️</div><div class="j-t">Objection Handler</div><div class="j-d">The 9 objections, what they really mean, and how to answer.</div></button>
         <button class="jump" data-view="menu"><div class="j-ico">🏷️</div><div class="j-t">Price Menu</div><div class="j-d">The official starting prices + retail comparison + margin math.</div></button>
-        <button class="jump" data-view="prescribe"><div class="j-ico">🩺</div><div class="j-t">Diagnose &amp; Prescribe</div><div class="j-d">The "big four" complaints → the right system, every time.</div></button>
         <button class="jump" data-view="kpis"><div class="j-ico">📊</div><div class="j-t">KPI Benchmarks</div><div class="j-d">CAC, CPL, close rate, the numbers that tell you if it's working.</div></button>
         <button class="jump" data-view="tools"><div class="j-ico">🧮</div><div class="j-t">Deal &amp; CAC Calculators</div><div class="j-d">Live profit-floor, CAC, and scaling math — plug in your numbers.</div></button>
       </div>
@@ -877,9 +874,9 @@ code{background:var(--bg3); border:1px solid var(--border); border-radius:5px; p
           <summary class="acc-q"><span class="qn">?</span> How do I maintain it / the salt?<span class="chev">▶</span></summary>
           <div class="acc-a">Two analogies that land: <em>"Treat the brine tank like a gas tank — fine to let it get low, you just never want it to hit empty or you'll lose water pressure."</em> And: <em>"It's like a trash can — pop the lid, glance in; the tank's black, the salt's white, easy to see. Under about half, grab another bag."</em><br><br><strong>Specifics:</strong> Home Depot, Diamond Crystal, ~$8/bag, one bag at a time. First fill lasts ~2 months, then every ~2–3 months for a family of four. Check every ~6 weeks until they learn their rhythm.</div>
         </details>
-        <details class="acc" data-q="lose water pressure distributor tube flow rate 28 gpm">
+        <details class="acc" data-q="lose water pressure distributor tube flow rate 25.5 gpm">
           <summary class="acc-q"><span class="qn">?</span> Will I lose water pressure?<span class="chev">▶</span></summary>
-          <div class="acc-a">No — the system is built around a wide 1.25" distributor tube and ~28 gpm flow, far above what a home draws (~10 gpm max). The <em>only</em> pressure-loss scenario is letting the brine tank hit empty (gas-tank analogy).</div>
+          <div class="acc-a">No — the system is built around a wide 1.25" distributor tube and a <strong>25.5 GPM</strong> valve flow, far above what a home draws (~10 gpm max). The <em>only</em> pressure-loss scenario is letting the brine tank hit empty (gas-tank analogy).</div>
         </details>
         <details class="acc" data-q="ro water too pure stripped minerals remineralization alkaline hungry">
           <summary class="acc-q"><span class="qn">?</span> Is the RO water too pure / stripped of minerals?<span class="chev">▶</span></summary>
@@ -924,33 +921,6 @@ code{background:var(--bg3); border:1px solid var(--border); border-radius:5px; p
       <div class="callout c-teal" style="margin-top:24px"><span class="ct">Build the bank as you go</span>Every new technical question + its answer gets added here so every rep can search it live. This is the single Google-Doc discipline that handles technical objections without anyone being a water expert.</div>
     </section>
 
-    <!-- ============ PRESCRIBE ============ -->
-    <section class="view" id="view-prescribe">
-      <span class="module-tag mt-sell">Sell</span>
-      <h1 class="view-title">Diagnose &amp; Prescribe</h1>
-      <p class="lede">Customer water complaints almost always reduce to <strong>four things.</strong> Know what each is and how your system fixes it, and you can prescribe a solution to virtually any city-water caller without a parts lecture. Sell the <em>outcome</em>, not the chemistry.</p>
-
-      <h2>The "Big Four"</h2>
-      <div class="grid2">
-        <div class="minicard"><div class="mc-t"><span class="mc-ico">💎</span> Hardness</div><div class="mc-d">Scale, dry skin &amp; hair, appliance wear.</div><div class="mc-fix">→ Softener</div></div>
-        <div class="minicard"><div class="mc-t"><span class="mc-ico">🧪</span> Contaminants / chlorine / taste</div><div class="mc-d">Chemical taste &amp; odor.</div><div class="mc-fix">→ Carbon (whole-home) + RO for drinking</div></div>
-        <div class="minicard"><div class="mc-t"><span class="mc-ico">☣️</span> PFAS / forever chemicals</div><div class="mc-d">Rising, emotional concern — watch local news.</div><div class="mc-fix">→ RO removes ~99% at the tap</div></div>
-        <div class="minicard"><div class="mc-t"><span class="mc-ico">🔩</span> Heavy metals (incl. iron)</div><div class="mc-d">Staining; heavy iron is a well specialty case.</div><div class="mc-fix">→ Softener/filtration + RO</div></div>
-      </div>
-
-      <div class="callout c-gold"><span class="ct">★ The standard prescription for the 95%</span>Whole-home softener (carbon + gravel + resin/salt, mixed-bed for city) <strong>+ tankless RO</strong> at the kitchen for drinking. The RO is a near-no-brainer add: "we're already in the home, it's only ~$400 more, takes up no space, and gives you the best-tasting, purest water you can get."</div>
-
-      <h2>Outcome-based discovery</h2>
-      <p>If they don't volunteer the problem, ask for the <strong>desired outcome, not the symptom:</strong></p>
-      <div class="script-line"><span class="sl-who">Ask</span>"Are you mainly after softer water for your hair and skin, better-tasting drinking water, longer-lasting appliances / less scale — or all of it?"</div>
-      <p>Whatever they pick, you're prescribing the same core solution (softener + RO) — but now you mirror <em>their own stated goal</em> back when you present, which closes far better than a parts lecture.</p>
-
-      <h2>What to actually say (sell the outcome)</h2>
-      <div class="callout c-teal"><span class="ct">The pitch</span>"Your skin and hair will feel great, your water will taste amazing, your appliances last longer, and ~99.9% of contaminants, PFAS and heavy metals are gone." Not: a lecture on ion exchange.</div>
-
-      <div class="callout c-blue"><span class="ct">Local micro-knowledge = instant credibility</span>Knowing neighboring towns' water profiles is one of the fastest trust signals on a call. Have a city/ZIP water fact ready to drop. <strong>You already have this</strong> — your Water Report tool covers 98 metro cities; pull the specific number before the call.</div>
-    </section>
-
     <!-- ============ FOLLOW-UP ============ -->
     <section class="view" id="view-followup">
       <span class="module-tag mt-sell">Sell</span>
@@ -958,15 +928,15 @@ code{background:var(--bg3); border:1px solid var(--border); border-radius:5px; p
       <p class="lede">The statistic the operators live by: <strong>response odds drop ~90% after the first 60 seconds.</strong> Call immediately on inbound. Then out-follow-up everyone — most deals close on the 7th–12th touch.</p>
 
       <h2>First contact — multi-channel, every time</h2>
-      <div class="callout c-navy"><span class="ct">One "touch" =</span>double-dial + voicemail + text — ideally from an iPhone so it lands as iMessage and a <strong>voice note</strong>. A FaceTime-audio call from a personal cell dramatically lifts pickup (nobody gets a sales FaceTime, so they answer).</div>
+      <div class="callout c-navy"><span class="ct">Each call =</span>a double-dial + a voicemail — ideally from an iPhone so the voicemail lands as an iMessage <strong>voice note</strong>. A FaceTime-audio call from a personal cell dramatically lifts pickup (nobody gets a sales FaceTime, so they answer). Texts go out <strong>separately</strong> — see the cadence below.</div>
 
       <h2>The follow-up sequence</h2>
       <ul>
-        <li><strong>Day one:</strong> 3 touches (morning / afternoon / evening), then daily.</li>
+        <li><strong>Call 4 times a day — morning, noon, afternoon, and evening.</strong> Different times of day catch different people; working folks answer in the evening.</li>
+        <li><strong>Send 1 text every other day</strong> on top of the calls. Keep it short and human — you're a person checking in, not a robot blasting them.</li>
         <li>Most deals close on the <strong>7th–12th touch</strong> (some say 6–8). "No response" means "not yet," not "no."</li>
-        <li>Pattern their availability — working people answer evenings.</li>
         <li><strong>Update CRM notes after every contact.</strong></li>
-        <li>After ~7–8 failed touches → move to the <strong>flash-sale bucket</strong> for periodic mass-offer campaigns.</li>
+        <li><strong>No response after 7 days → move them to the nurture pipeline.</strong> You've made your pushes; now they drop into long-term automated nurture instead of the daily cadence.</li>
       </ul>
 
       <h2>The friction re-engagement text (for ghosters)</h2>
@@ -1058,9 +1028,9 @@ code{background:var(--bg3); border:1px solid var(--border); border-radius:5px; p
       <p class="lede">What you'll actually sell, and the credibility story behind each. You don't need to be a water expert — this is back-pocket knowledge, not your pitch.</p>
 
       <div data-search-group="Product">
-        <div class="card" data-q="large single tank mixed bed softener 99 workhorse city 2999"><div class="card-head"><h3>FilterSoft Pro — Large Single-Tank Mixed-Bed</h3><span data-pk="large" class="badge b-gold">99% Workhorse · $2,999</span></div><p>A single tank with ~1.5 cu ft resin + ~0.5 cu ft carbon (matched so both expire together). Removes hardness + chlorine. What you sell on the vast majority of city jobs. If they push "single tanks don't last as long" — honest answer: it's not <em>worse</em> water, it just doesn't last as long as a dual (~7–12 yrs vs. ~12–20), and we offer both so we can be unbiased.</p></div>
+        <div class="card" data-q="large single tank mixed bed softener 99 workhorse city 2999"><div class="card-head"><h3>FilterSoft Pro — Large Single-Tank Mixed-Bed</h3><span data-pk="large" class="badge b-gold">99% Workhorse · $2,999</span></div><p>A single tank — <strong>36,000-grain</strong>, ~1.1 cu ft CG10 softening resin + coconut-shell carbon mixed in one 10&quot;×54&quot; tank. Removes hardness + chlorine. What you sell on the vast majority of city jobs. If they push "single tanks don't last as long" — honest answer: it's not <em>worse</em> water, it just doesn't last as long as a dual (~7–12 yrs vs. ~12–20), and we offer both so we can be unbiased.</p></div>
 
-        <div class="card" data-q="extra large xl 64000 grain longevity 8 residents 4 baths 3399 filtersoft pro xl"><div class="card-head"><h3>FilterSoft Pro — Extra Large (XL Single-Tank)</h3><span data-pk="xl" class="badge b-blue">$3,399</span></div><p>Same system, larger tank (~64,000-grain). An optional step-up for larger homes — but for a big home (over 4 baths <strong>and</strong> over 6 people) our default is the Dual-Tank, not the XL. Flow is essentially the same (~28 gpm) — the bigger tank is about <strong>longevity</strong>. Don't special-order an XL when the standard will do.</p></div>
+        <div class="card" data-q="extra large xl 48000 grain longevity 8 residents 4 baths 3399 filtersoft pro xl"><div class="card-head"><h3>FilterSoft Pro — Extra Large (XL Single-Tank)</h3><span data-pk="xl" class="badge b-blue">$3,399</span></div><p>Same system, larger tank — <strong>48,000-grain</strong>, 1.5 cu ft resin, 12&quot;×52&quot;. An optional step-up for larger homes — but for a big home (over 4 baths <strong>and</strong> over 6 people) our default is the Dual-Tank, not the XL. Flow is essentially the same (~25.5 gpm) — the bigger tank is about <strong>longevity</strong>. Don't special-order an XL when the standard will do.</p></div>
 
         <div class="card" data-q="dual tank city premium best backwash carbon self cleaning 3999 filtersoft max"><div class="card-head"><h3>FilterSoft Max — Dual-Tank City, The Premium</h3><span data-pk="dualCity" class="badge b-teal">Best City System · $3,999</span></div><p>Two tanks (carbon + resin) with the patented ability to <strong>backwash the carbon tank too</strong> — so it self-cleans and lasts 10–20+ years instead of needing a carbon swap every ~2–3 years. Two tanks also mean <strong>more contact time</strong> — the water spends longer against the media, so you get deeper filtration and more thorough softening. This is the one to recommend for families who tell you they want the <strong>highest-quality, longest-term solution</strong>. Frame it straight: better filtration and it lasts longer — worth it if they're staying in the home.</p></div>
 
@@ -2123,7 +2093,7 @@ const quizData=[
       ["It makes the system run quieter","Valve material doesn't change the noise."]]},
   {cat:"Specs & What Makes Us Different",q:"What's our water-line size, and why does it matter?",a:1,
    o:[["1 inch — a modest upgrade","Close, but ours is bigger still."],
-      ["1¼ inch — no pressure loss","Correct — a wider line means 27–30 GPM and no bottleneck. A ¾-inch line is a thumb over a garden hose."],
+      ["1¼ inch — no pressure loss","Correct — a wider line means a 25.5 GPM flow and no bottleneck. A ¾-inch line is a thumb over a garden hose."],
       ["¾ inch — industry standard","That's the competitors' line — the bottleneck we avoid."],
       ["2 inch — maximum flow","Overkill, and not what we run."]]},
   {cat:"Specs & What Makes Us Different",q:"Our resin — brand and crosslink percentage?",a:2,
@@ -2155,7 +2125,7 @@ const quizData=[
    o:[["Grams Per Mineral","Not a real measurement."],
       ["Gallons Per Month","Not what GPM means."],
       ["Gallons Per Minute — ours is 10–15","Right term, wrong number — 10–15 is the competition."],
-      ["Gallons Per Minute — ours is 27–30","Correct — that flow is why our system never drops the home's pressure."]]},
+      ["Gallons Per Minute — ours is 25.5","Correct — that 25.5 GPM valve flow is why our system never drops the home's pressure."]]},
   {cat:"Specs & What Makes Us Different",q:"Why does the RO add a remineralizing/alkaline stage instead of leaving the water pure?",a:0,
    o:[["Pure RO water is aggressive — minerals are added back","Correct — bare RO water is flat, slightly acidic and leaches minerals. Adding some back improves taste and raises pH to ~8.5, like premium bottled water."],
       ["To kill any leftover bacteria","pH doesn't disinfect."],
@@ -2319,13 +2289,13 @@ const quizData=[
   {cat:"CRM, Outreach & Follow-Up",q:"What's the daily outreach cadence on an active lead?",a:2,
    o:[["One call a week","Far too little."],
       ["Ten calls an hour","That's harassment, not cadence."],
-      ["3 calls + 1 text a day; after-work is best","Correct — morning, afternoon, and after work, when people are home and on their phones."],
+      ["4 calls a day + a text every other day","Correct — morning, noon, afternoon, and evening; a text every other day on top. Evenings are best, when people are home and on their phones."],
       ["Email only","We call and text — not email-only."]]},
   {cat:"CRM, Outreach & Follow-Up",q:"How long do you actively work a lead before moving it to nurture?",a:3,
    o:[["About 1 day","Too soon."],
       ["About 6 months of daily dials","Too long to actively dial."],
-      ["You never stop calling","After ~2 weeks they move to the nurture sequence."],
-      ["About 2 weeks, then the breakup text","Correct — two weeks of the cadence, then the breakup text, then long-term automated nurture."]]},
+      ["You never stop calling","After 7 days with no response they move to the nurture pipeline."],
+      ["About 7 days, then the breakup text","Correct — 7 days of the cadence with no response, then the breakup text, then the long-term automated nurture pipeline."]]},
   {cat:"CRM, Outreach & Follow-Up",q:"What's our scheduling tool?",a:0,
    o:[["ScheduleDrop","Correct — it runs the install calendar and contractor timesheets."],
       ["Jobber","We use ScheduleDrop now."],

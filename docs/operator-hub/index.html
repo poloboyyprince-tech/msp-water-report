@@ -500,7 +500,7 @@ code{background:var(--bg3); border:1px solid var(--border); border-radius:5px; p
         <button class="nav-link" data-view="pk"><span class="nav-ico">🧠</span> Know Your Product</button>
         <button class="nav-link" data-view="quiz"><span class="nav-ico">✅</span> Knowledge Test</button>
         <button class="nav-link" data-view="roleplay"><span class="nav-ico">🎭</span> AI Role-Play</button>
-        <button class="nav-link" data-view="trackers"><span class="nav-ico">🗂️</span> Referral &amp; RO Trackers</button>
+        <button class="nav-link" data-view="trackers"><span class="nav-ico">🗂️</span> Referral Tracker</button>
       </div>
       <div class="nav-group">
         <div class="nav-group-label">Operate</div>
@@ -1491,8 +1491,8 @@ code{background:var(--bg3); border:1px solid var(--border); border-radius:5px; p
     <!-- ============ TRACKERS ============ -->
     <section class="view" id="view-trackers">
       <span class="module-tag mt-grow">Tools</span>
-      <h1 class="view-title">Referral &amp; RO Recurring Trackers</h1>
-      <p class="lede">The two engines that compound: <strong>referrals</strong> (the cheapest, highest-converting business you'll ever get) and <strong>RO filter recurring</strong> (the recurring that actually works, because tankless filters are supplier-only). These save in <em>this browser</em> only — a lightweight stand-in until it lives in your CRM.</p>
+      <h1 class="view-title">Referral Tracker</h1>
+      <p class="lede">The cheapest, highest-converting business you'll ever get: <strong>referrals</strong>. Log every gift card you hand out and watch the pipeline compound. Saves in <em>this browser</em> only — a lightweight stand-in until it lives in your CRM.</p>
 
       <div class="card">
         <div class="card-head"><h3 style="margin:0">🤝 Two-Way $100 Gift Card Tracker</h3></div>
@@ -1510,29 +1510,6 @@ code{background:var(--bg3); border:1px solid var(--border); border-radius:5px; p
         <div class="trk-list" id="ref-list"></div>
       </div>
 
-      <div class="card">
-        <div class="card-head"><h3 style="margin:0">🔁 RO Filter Recurring Tracker</h3></div>
-        <p class="card-sub">Log each install's month; the annual <strong>$199 RO filter service</strong> (all three filters) comes due 12 months later. Call each month's cohort when they're due — ship to the door or send a tech, same price. Tankless filters are supplier-only: real lock-in.</p>
-        <div class="result-grid" style="margin-top:0;margin-bottom:14px">
-          <div class="rtile"><div class="rt-l">Due / overdue now</div><div class="rt-v" id="rec-due">0</div></div>
-          <div class="rtile"><div class="rt-l">Recurring booked</div><div class="rt-v" id="rec-booked">$0</div></div>
-          <div class="rtile"><div class="rt-l">Annual pipeline value</div><div class="rt-v" id="rec-pipeline">$0</div></div>
-        </div>
-        <div class="calc-grid">
-          <div class="field"><label>Customer</label><input id="rec-name" type="text" placeholder="Customer name"></div>
-          <div class="field"><label>Install month</label><input id="rec-install" type="month"></div>
-          <div class="field"><label>RO type</label>
-            <select id="rec-type">
-              <option value="Tankless RO">AlkaPro 800 Tankless RO (DIY-friendly · ship filters)</option>
-              <option value="Tank RO">PurePro Tank RO (billable service call)</option>
-            </select>
-          </div>
-        </div>
-        <button class="btn" id="rec-add">+ Add customer</button>
-        <div class="trk-list" id="rec-list"></div>
-      </div>
-
-      <div class="callout c-amber"><span class="ct">The lock-in line, said plainly</span>When they ask <em>"can I buy the filters myself?"</em> — the answer is a plain <strong>"no, those come through us."</strong> No apology. At the ~1-year mark the lifetime-support group chat pings them: "ship to your door or send a tech, same price either way, $199, covers all three filters."</div>
     </section>
 
     <!-- ============ KNOWLEDGE TEST ============ -->
@@ -2048,55 +2025,6 @@ code{background:var(--bg3); border:1px solid var(--border); border-radius:5px; p
     renderRef();
   }
 
-  /* ---- RO recurring tracker ---- */
-  var REC='msp_recurring';
-  function renderRec(){
-    var data=load(REC), list=$('rec-list');
-    if(!list) return;
-    var now=new Date(), dueCount=0, sold=0;
-    data.forEach(function(r){
-      var inst=new Date(r.install+'-01T00:00:00');
-      var due=new Date(inst); due.setMonth(due.getMonth()+12);
-      r._dueLabel = due.toLocaleDateString('en-US',{month:'short',year:'numeric'});
-      r._instLabel = inst.toLocaleDateString('en-US',{month:'short',year:'numeric'});
-      r._overdue = now >= due;
-      var monthsToDue = (due.getFullYear()-now.getFullYear())*12 + (due.getMonth()-now.getMonth());
-      r._soon = (!r._overdue && monthsToDue<=1);
-      if((r._overdue||r._soon) && !r.sold) dueCount++;
-      if(r.sold) sold++;
-    });
-    $('rec-due').textContent = dueCount;
-    $('rec-booked').textContent = fmt(sold*199);
-    $('rec-pipeline').textContent = fmt(data.length*199);
-    if(!data.length){ list.innerHTML='<div class="trk-empty">No customers tracked yet. Log each install’s month — the annual $199 RO filter call comes due 12 months later.</div>'; return; }
-    list.innerHTML = data.map(function(r,i){
-      var pill = r.sold ? '<span class="pill ok">RO sold · $199</span>'
-        : r._overdue ? '<span class="pill due">Call overdue</span>'
-        : r._soon ? '<span class="pill soon">Due now</span>'
-        : '<span class="pill up">Due '+r._dueLabel+'</span>';
-      return '<div class="trk-row"><div class="trk-main"><div class="trk-t">'+esc(r.name)+' '+pill+'</div>'
-        +'<div class="trk-s">'+esc(r.type||'RO')+' · installed '+r._instLabel+'</div></div>'
-        +'<div class="trk-actions">'
-        +'<button class="btn btn-sm '+(r.sold?'btn-ghost':'btn-teal')+'" data-rec-sold="'+i+'">'+(r.sold?'Undo':'Mark sold')+'</button>'
-        +'<button class="btn btn-sm btn-ghost" data-rec-del="'+i+'" aria-label="Delete">✕</button>'
-        +'</div></div>';
-    }).join('');
-  }
-  if($('rec-add')){
-    $('rec-add').addEventListener('click', function(){
-      var name=$('rec-name').value.trim(), inst=$('rec-install').value;
-      if(!name){ $('rec-name').focus(); return; }
-      if(!inst){ $('rec-install').focus(); return; }
-      var data=load(REC); data.push({name:name, install:inst, type:$('rec-type').value, sold:false});
-      save(REC,data); $('rec-name').value=''; $('rec-name').focus(); renderRec();
-    });
-    $('rec-list').addEventListener('click', function(e){
-      var s=e.target.getAttribute('data-rec-sold'), d=e.target.getAttribute('data-rec-del'), data=load(REC);
-      if(s!=null){ data[+s].sold = !data[+s].sold; save(REC,data); renderRec(); }
-      else if(d!=null){ data.splice(+d,1); save(REC,data); renderRec(); }
-    });
-    renderRec();
-  }
 })();
 </script>
 <script>
